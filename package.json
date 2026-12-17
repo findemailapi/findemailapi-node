@@ -1,14 +1,32 @@
 {
-  "name":"findemailapi",
-  "version":"1.0.0",
-  "description":"Find work emails, verify lists and inspect domain mail records with FindEmailAPI.",
-  "type":"module",
-  "exports":"./index.js",
-  "files":["index.js"],
-  "engines":{"node":">=18"},
-  "scripts":{"test":"node --test"},
-  "author":"FindEmailAPI <support@findemailapi.com>",
-  "homepage":"https://findemailapi.com",
-  "repository":"https://github.com/findemailapi/findemailapi-node.git",
-  "keywords":["email-finder","email-verification","disposable-email","mx"]
+  "name": "@findemailapi/sdk",
+  "version": "1.0.0",
+  "description": "Find work emails, verify lists and inspect domain mail records with FindEmailAPI.",
+  "type": "module",
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "FindEmailAPI <support@findemailapi.com>",
+  "homepage": "https://findemailapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/findemailapi/findemailapi-node.git"
+  },
+  "keywords": [
+    "email-finder",
+    "email-verification",
+    "disposable-email",
+    "mx"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
 }

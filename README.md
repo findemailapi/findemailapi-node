@@ -5,20 +5,20 @@ Check mail records and disposable domains without a key. Find work addresses and
 ## Run a free check
 
 ```sh
-npm install git+https://github.com/findemailapi/findemailapi-node.git
+npm install @findemailapi/sdk
 ```
 
 Save as `check.mjs` and run `node check.mjs`.
 
 ```js
-import { FindEmailAPI } from 'findemailapi'
+import { FindEmailAPI } from '@findemailapi/sdk'
 
 const client = new FindEmailAPI()
 const { data } = await client.domainHealth('findemailapi.com')
 console.log(data.has_mx, data.has_spf, data.has_dmarc)
 ```
 
-Use `client.disposable('example.org')` to check a domain locally in your application via the free endpoint.
+Use `client.disposable('example.org')` to check a domain via the free endpoint.
 
 ## Authenticated methods
 
